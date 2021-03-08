@@ -1,4 +1,4 @@
-Create new python file and copy/paste the following code.
+#### Create new python file and copy/paste the following code.
 
 ```
 if __name__ == '__main__':
@@ -12,6 +12,7 @@ if __name__ == '__main__':
     print("Your total pay is: " + str(total))
 ```
 
+***
 
 #### References
 * https://snakify.org/en/lessons/integer_float_numbers/
