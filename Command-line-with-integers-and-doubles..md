@@ -11,3 +11,7 @@ if __name__ == '__main__':
     total =  int(hours) * float(rate)
     print("Your total pay is: " + str(total))
 ```
+
+
+#### References
+* https://snakify.org/en/lessons/integer_float_numbers/
